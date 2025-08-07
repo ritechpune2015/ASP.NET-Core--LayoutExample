@@ -1,0 +1,53 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    @RenderSection("Head",true)
+</head>
+<body>
+    <table style="width:100%;">
+        <tr style="background-color:antiquewhite">
+            <td>
+                <table>
+                    <tr>
+                        <td>Logo</td>
+                        <td>
+                            <h1 style="color:red"> RI-TECH </h1>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="background-color:deepskyblue;color:white;">
+               <a href="/Home/Index" style="background-color:red;padding:2px;margin:3px;color:white;"> Home</a>
+                <a href="/Home/About" style="background-color:red;padding:2px;margin:3px;color:white;"> About</a>
+                <a href="/Home/Contact" style="background-color:red;padding:2px;margin:3px;color:white;"> Contact</a>
+                <a href="/Home/Services" style="background-color:red;padding:2px;margin:3px;color:white;"> Services</a>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <marquee>
+                    @RenderSection("News",false)
+                </marquee>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                <hr />
+                 <h2>View Content </h2>
+                  @RenderBody()
+                <hr />
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="background-color:deepskyblue;color:white;">
+                &copy; All rights reseved to RI-TECH 
+                @RenderSection("PageName",false)
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
